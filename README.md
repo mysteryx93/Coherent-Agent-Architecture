@@ -1,6 +1,6 @@
 # Coherent Agent Architecture
 
-Stripping the noise and increasing precision reduces token usage by about 50%. Models stop breaking code when making edits.
+Strip the noise and increase precision. Reduces token usage by about 50%. Models stop breaking code when making edits.
 
 ### Transitioning LLMs from Probabilistic Prediction to Sovereign Projection.
 
@@ -68,6 +68,10 @@ Copy these skills into `~/.codex/skills/` or the folder for your agent. While mo
 - Explicit, readable C# patterns
 - No unnecessary UI tests
 - xunit executable tests (simple and fast)
+
+## Author
+
+[Etienne Charland](https://www.hanumaninstitute.com) — Coherence Programming | Reality Engineering | Soul Architect
 
 ### Architectural Coherence & .NET Consulting
 
