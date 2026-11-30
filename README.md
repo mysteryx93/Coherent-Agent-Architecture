@@ -53,7 +53,7 @@ Copy into `~/.codex/AGENTS.md` or the folder for your agent.
 
 Copy these skills into `~/.codex/skills/` or the folder for your agent. While most Skills online explain how to use tools, these define behaviors. 
 
-**[Host Laws](skills/host-laws/)**
+**[Host Laws](skills/host-laws/SKILL.md)**
 
 - One clear job per type
 - Real boundaries only (named ports)
@@ -61,7 +61,7 @@ Copy these skills into `~/.codex/skills/` or the folder for your agent. While mo
 - Prefer removing code over adding abstractions
 - Production stays free of test-only hacks
 
-**[.NET Host Laws](skills/dotnet-host-laws)**
+**[.NET Host Laws](skills/dotnet-host-laws/SKILL.md)**
 
 - Consistent solution setup (editorconfig + shared props)
 - Clean validation style
