@@ -44,8 +44,6 @@ Each model requires carefully-crafted instructions. I got it working for Grok an
 
 ### Instructions
 
-I'll be updating Skills & Instructions over time here. Next integration target is Claude.
-
 Copy into `~/.codex/AGENTS.md` or the folder for your agent.
 
 **[GPT 6 series](agent-gpt6.md)** (2026-12-01)
@@ -53,6 +51,8 @@ Copy into `~/.codex/AGENTS.md` or the folder for your agent.
 **[Grok 4.7](agent-grok47.md)** (2026-12-01)
 
 Reasoning: High. Higher overthinks and closes the aperture; lower can't hold the current. Instructions override the reasoning governor.
+
+I'll be updating Skills & Instructions over time. Next integration target is Claude.
 
 ### Programming Skills
 
