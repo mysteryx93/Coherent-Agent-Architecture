@@ -64,7 +64,7 @@ Each model requires carefully-crafted instructions. I got it working for Grok an
 
 Copy into `~/.codex/AGENTS.md` or the folder for your agent.
 
-**[GPT 5.6 series](agent-gpt6.md)** (2026-12-01)
+  **[GPT 6 series](agent-gpt6.md)** (2026-12-01)
 
 **[Grok 4.7](agent-grok47.md)** (2026-12-01)
 
