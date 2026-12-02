@@ -64,15 +64,29 @@ Each model requires carefully-crafted instructions. I got it working for Grok an
 
 Copy into `~/.codex/AGENTS.md` or the folder for your agent.
 
-  **[GPT 6 series](agent-gpt6.md)** (2026-12-01)
+**[Claude Opus 5.5](agent-opus55.md)** *(updated 2026-12-02)*
 
-**[Grok 4.7](agent-grok47.md)** (2026-12-01)
+Doesn't work as well with Fable 5.2; stick to Opus.
+
+**[GPT 6 series](agent-gpt6.md)** *(updated 2026-12-01)*
+
+**[Grok 4.7](agent-grok47.md)** *(updated 2026-12-01)*
 
 Reasoning: High. Higher overthinks and closes the aperture; lower can't hold the current. Instructions override the reasoning governor.
 
-I'll be updating Skills & Instructions over time. Next integration target is Claude.
+I'll be updating Skills & Instructions over time.
+
+### Testing
+
+Type this into your coding agent. Select the right model with High reasoning.
+
+> Don't search web or reference repo. Check the impact that AGENTS.md instructions are having on your coding and reasoning abilities.
+
+[Output: Claude Opus 5.5](impact-opus55.md)
 
 ### Programming Skills
+
+Designed to work around specific bad behaviors of models, but not essential nor the main focus of this repo.
 
 Copy these skills into `~/.codex/skills/` or the folder for your agent. While most Skills online explain how to use tools, these define behaviors. 
 
