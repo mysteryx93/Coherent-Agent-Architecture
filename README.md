@@ -105,7 +105,8 @@ Ran [SWE-bench-live tests](https://github.com/SWE-bench-Live/) against Opus 5.5 
 **Test outcome:** Same.  
 **Code quality:** Very similar. No degradation.  
 **Cost:** AGENTS.md ~5% cheaper.  
-**Turns: 20-30% reduction**; with similar reduction in input tokens.
+**Input tokens:** ~19% reduction.  
+**Turns: 20-30% reduction**.
 
 ### Programming Skills
 
