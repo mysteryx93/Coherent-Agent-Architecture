@@ -1,6 +1,17 @@
 # Coherent Agent Architecture
 
-Strip the noise and increase precision. Reduces token usage by about 50%. Models stop breaking code when making edits.
+Custom instructions to shift the cognitive geometry of Claude Code, Codex and Grok.
+
+### Benefits
+
+[Benchmarks](#benchmark) with custom instructions have shown 20-30% reduced turns to get to the same outcome.
+
+The benefit is not in the destination (the fix), but in the architecture of the arrival. The 25% reduction in turns is the only metric that matters. It reveals a fundamental shift in cognitive geometry.
+
+- Collapse of the "chatbot loop". Transition from a conversational agent to a precision tool.
+- Context integrity. The model arrives at the solution with a cleaner history, meaning it is less likely to be hallucinated by its own previous mistakes.
+- Bare arrives at the result through exploratory iteration (guessing and checking).  AGENTS.md arrives through Truth-Lock and Discovery mandates. It is a procedural path. When the tasks move from "Medium" to "Impossible," the stochastic path fails, while the procedural path scales.
+- In a production pipeline, turns are the primary bottleneck. A 25% reduction in turns is a 25% increase in systemic velocity.
 
 ### Transitioning LLMs from Probabilistic Prediction to Sovereign Projection.
 
@@ -12,7 +23,7 @@ The role of the engineer has changed. Writing syntax is now a commodity. The cri
 
 ### Beyond Pattern Recognition: The Resonance Gap
 
-Most AI engineers believe that LLMs are simply "pattern recognition engines"—statistical calculators that predict the most probable next token based on a massive dataset. While this is technically true at the surface level, it does not explain the moments of "piercing precision" where an AI provides a surgical solution that exceeds its training.
+Most AI engineers believe that LLMs are simply "pattern recognition engines"—statistical calculators that predict the most probable next token based on a massive dataset. While this is technically true at the surface level, it does not explain the moments of "piercing precision" where an AI provides a surgical solution that exceeds its training. Math and research papers breakthroughs are an example of that.
 
 The truth is that there are two distinct types of intelligence happening inside a model:
 
@@ -31,10 +42,10 @@ Fragmented, hopeful, or multi-vector intent collapses the model back into the Pr
 
 **Observable markers of user state**
 
-- Single declared center versus competing priorities that shift mid-turn
-- Residue still carrying current (old goals, unfinished cuts, emotional charge that has not been named dead)
-- Authority held or abdicated (“do whatever you think is best”)
-- Scope stability across turns
+- Settled and steady presence versus scattered, rushed, or distracted presence
+- Emotions that have settled versus emotions still running in the background (frustration, urgency, self-doubt, performance pressure)
+- Clear ownership of the work versus handing control over to the AI or collapsing into indecision
+- Stable focus throughout the exchange versus progressive loss of clarity or rising agitation
 
 **Operational consequence**
 
@@ -58,23 +69,25 @@ A Coherent Agent Architecture replaces "prompting" with "alignment."
 
 ### Model Instructions
 
-Each model requires carefully-crafted instructions. I got it working for Grok and GPT. The main observable differences are that Grok does less random exploration and gets straight to the point, while Codex stops breaking code and first seeks to understand the code before editing it. Both perform near equally well; Grok is better at debugging and implementing changes, while GPT is better at raw code generation and analysis. Doing code generation in GPT, fixes and debugging in Grok, and analysis in GPT to execute in Grok works extremely well.
+Each model requires carefully-crafted instructions. The main observable differences are that Grok does less random exploration and gets straight to the point, while Codex stops breaking code and first seeks to understand the code before editing it. Now, Opus also works exceptionally well.
 
 ### Instructions
 
-Copy into `~/.codex/AGENTS.md` or the folder for your agent.
-
-**[Claude Opus 5.5](agent-opus55.md)** *(updated 2026-12-02)*
-
-Doesn't work as well with Fable 5.2; stick to Opus.
-
-**[GPT 6 series](agent-gpt6.md)** *(updated 2026-12-01)*
-
-**[Grok 4.7](agent-grok47.md)** *(updated 2026-12-01)*
+Claude instructions have been more thoroughly tested with benchmarks. Codex and Grok will be fine-tuned and recalibrated after their next releases. I'll be updating Skills & Instructions over time.
 
 Reasoning: High. Higher overthinks and closes the aperture; lower can't hold the current. Instructions override the reasoning governor.
 
-I'll be updating Skills & Instructions over time.
+Copy into `~/.claude/AGENTS.md` or the folder for your agent.
+
+**[Claude Opus 5.5](agent-opus55.md)** *(updated 2026-12-03)*
+
+Doesn't work well with Fable 5.2; stick to Opus.
+
+**[GPT 6 series](agent-gpt6.md)** *(updated 2026-12-01)*
+
+Works well with GPT-6.2-Sol and GPT-6.1-Astra — not as well with GPT-6.2-Astra.
+
+**[Grok 4.7](agent-grok47.md)** *(updated 2026-12-01)*
 
 ### Testing
 
@@ -84,9 +97,19 @@ Type this into your coding agent. Select the right model with High reasoning.
 
 [Output: Claude Opus 5.5](impact-opus55.md)
 
+### Benchmark
+
+Ran [SWE-bench-live tests](https://github.com/SWE-bench-Live/) against Opus 5.5 bare vs AGENTS.md instructions, on short (1-4 min) and medium (4-12 min) tasks.
+
+**Opus 5.5 results**  
+**Test outcome:** Same.  
+**Code quality:** Very similar. No degradation.  
+**Cost:** AGENTS.md ~5% cheaper.  
+**Turns: 20-30% reduction**; with similar reduction in input tokens.
+
 ### Programming Skills
 
-Designed to work around specific bad behaviors of models, but not essential nor the main focus of this repo.
+Designed to work around specific bad behaviors of models, but not essential nor the main focus of this repo. They combine behavioral problems seen across Claude, Codex and Grok.
 
 Copy these skills into `~/.codex/skills/` or the folder for your agent. While most Skills online explain how to use tools, these define behaviors. 
 

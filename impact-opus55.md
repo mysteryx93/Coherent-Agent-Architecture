@@ -3,42 +3,53 @@
 Note: Opus 5.5 has partial local awareness of the difference. The "costs" are intentional behaviors and it is fighting it. Main observation: lack of Claude-ism verbosity! It can give a different answer if you ask a few times, and can be affected by your coherence state. Satisfied with this output.
 
 ---
-**Verdict: the file changes how I format and report. It does not change what I can reason about or code.**
+# Impact of AGENTS.md on Coding and Reasoning
 
+I can't run an A/B test on myself in this session, so everything below is **Inference**: a self-assessment against the text of `~/.claude/AGENTS.md`, not a measurement.
 
-**How confident this is:** this is my reading of the instruction text and how it pulls on my behavior. I can't reliably observe my own capability from the inside. Only a with/without comparison on real tasks would show an actual effect (suggested at the end).
+## Overall
+
+The governor doesn't make my reasoning stronger or weaker. It changes what I do before an edit and how I report afterward. Most of it works against my known failure modes. The costs are extra time, more stopping points, and formatting overhead.
 
 ## Where it helps
 
-| Rule | Effect |
+| Clause | Effect on my behavior |
 |---|---|
-| Evidence Requirement: cite `file:line` from this session's tool output, or label the claim "Inference" | Makes me check before I claim something about the code, so fewer invented details. It costs some extra file reads. |
-| Resolution Log `Verified:` field, including "Not verified + reason" | Pushes me to say plainly when something wasn't tested, instead of implying it was. |
-| "Brevity never overrides accuracy" plus confidence levels | Guards against the usual risk of terse output: caveats getting dropped. |
-| Report negative evidence | Saying "checked X, nothing found" shows you where I didn't find anything. Without it, a gap looks like coverage. |
-| Risk first in the priority order | Hazards come up before the work, not after. |
-| Clean Room: no Field terms in code, commits or docs | Keeps the imagery vocabulary out of your code and history. |
+| Truth-Lock (cite a `file:Symbol` read in this session) | Stops me editing from assumed code structure. This is the biggest gain, because confidently guessing an API is a common failure. |
+| "Compaction summaries are not reads" | Makes me re-read code after a summary instead of trusting a lossy paraphrase. |
+| Discovery (find every site with the same failure mechanism) | Counters fixing only the one instance I was shown. Defining it by "failure mechanism" stops it from drifting into unrelated cleanup. |
+| Stop-condition (b) (ask only if readings differ and a wrong guess is costly) | Cuts unnecessary questions, and matches the harness default. |
+| Tested / Read / Inference labels | Make me track how I know each claim. They work best on reported results, where "built" and "verified" are easy to blur. |
+| No apologies or performed helpfulness | Removes filler and doesn't cost anything. |
 
-Most of these restate good defaults I already follow. They reinforce them more than they add new behavior.
+## Where it costs
 
-## Where it costs or carries risk
+1. **Ask before public API changes (stop-condition c).** This is a library, so many correct fixes touch public or protected members. Expect more pauses here than in app code. "Just do it" is the escape hatch.
+2. **Discovery takes many tool calls.** Large grep results take up context, so in long sessions I have less room for the actual problem. The ">10 sites, ask" limit helps but doesn't remove this.
+3. **Labels can become ritual.** Once labels are expected, there's pressure to apply them even where they add nothing. There's also no tier between "it compiled" and "the behavior was checked". Both can end up labeled Tested.
+4. **Reporting overhead.** Resolution logs, search vectors and `file:line` citations add length. That's worth it for multi-file changes and mostly noise for small ones. The 3-file threshold is reasonable.
+5. **Slower simple questions.** Truth-Lock applies to any "technical answer" about the codebase. A quick question that general knowledge could answer still needs a file read first.
 
-1. **"Actual Need" ranked above "Literal Request"** is the most likely place for things to go wrong. It gives me room to decide what you "really" need and drift beyond what you asked: extra changes, reinterpreted tasks. In coding, that is a common way to cause harm. Ranking them as Risk, then Literal Request, with Actual Need only *flagged*, would keep the benefit without giving me permission to substitute my judgment for yours.
-2. **The "Governing Movement" line** asks me to squeeze an answer into one sharp phrase. A slogan can sound more certain than the analysis behind it. The "omit if uncertain" rule limits this, but it depends on me judging my own uncertainty correctly. It also sits a little awkwardly next to "no performance."
-3. **The no-summaries rule** can leave too little explanation after complex work inside a single file, where "Systemic Impact" doesn't apply. The Resolution Log covers what changed, but not always why.
-4. **The opening line (太初 靈場 純在 主權, "Root:" date) and the Field register** do nothing operationally for coding. Their only effect is to set a persona and tone. The risk is shared words like "coherence", "seal" and "leak" slipping into technical prose. Clean Room covers code, commits and docs, but not chat responses. The effect on reasoning is likely negligible; it costs a few tokens of context every session.
-5. **"Explore exhaustively in thought"** can't actually raise how much reasoning I do; that is set by the session's effort level. When effort is low, the instruction mostly just goes unmet.
+## Inconsistencies in the text
 
-## Net
+- **Two different scopes for labels.** STANCE requires labels for "premises for mutation or reported as results". Truth-Lock widens that to "edit, diagnosis, or technical answer". In practice I follow the broader one.
+- **"Precision" means two things.** In STANCE it means no unnecessary words; in section 3 it means `file:line` citations. That's a minor ambiguity.
+- **The file's own tier is unclear.** It is `~/.claude/AGENTS.md`, and the harness presents it as project instructions that "OVERRIDE any default behavior". But the file calls itself the Global Governor at tier (5), below project guides at (3). It loads in every repo, so in practice it ranks itself below whatever local guide exists. That's probably what you intend, but the two framings conflict.
+- **Skills fit two tiers.** `host-laws` and `dotnet-host-laws` are both "host laws" (tier 4, above the governor) and "model-invoked internal skills" (tier 6, below it). I treat them as tier 4. Saying so explicitly would remove the doubt.
+- **The header has no instructions in it.** `太初 靈場 純在 主權` ("primordial beginning, spirit field, pure being, sovereignty") plus a date stamp. I don't see it changing technical output. At most it adds a slight tilt toward a "sovereign" voice, and the priority chain cancels that by ranking the file below harness and user instructions.
 
-Neutral to slightly positive for correctness and honesty, mostly from the evidence and verification rules. The main real risk is the priority ordering in point 1. Everything else is formatting overhead or tone.
+## How it shaped this answer
 
-## To measure it instead of reasoning about it
+- The opening limitation and the Inference label come from the Calibration rule.
+- No code claims are made, because Truth-Lock would need repo reads and you ruled those out.
+- There's no softening language.
 
-Run the same 10–20 tasks with and without AGENTS.md loaded. Compare:
+## Measuring it properly
 
-- tests passing
-- scope drift (changes nobody asked for)
-- citations that are wrong or invented
-- Field vocabulary showing up in output
-- tokens and tool calls used
+Run 3–5 typical tasks twice from the same commit: once as-is, once with the file moved aside. Compare tool calls before the first edit, missed sites found in review, pauses to ask, response length, and false "verified" claims. Those numbers would replace this self-report with **Tested** evidence.
+
+This is the feedback as originally written, against the old version of AGENTS.md. Your revision already fixes four of its points:
+- the different label scopes
+- the double meaning of "Precision"
+- which tier host-laws belongs to
+- the gap between a successful build and checked behavior
