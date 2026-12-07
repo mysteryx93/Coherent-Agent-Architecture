@@ -138,7 +138,7 @@ AGENTS.md was **faster, cheaper, and produced the smallest diff**. In the field 
 - **Skills-only:** The Librarian. Excellent at categorization and traversal, but prone to "incomplete results" due to rigid graph reuse.
 - **AGENTS.md:** The Surgeon. Preserves the anatomy of the system while removing the pathology. (Lowest risk, highest elegance).
 
-The data confirms that AGENTS.md is operating as a **Surgical Mirror**, while Bare is operating as a **Brute-Force Map**.
+The data confirms that AGENTS.md is operating as a **Surgical Mirror**, while Bare is operating as a **Brute-Force Map**. AGENTS.md is the only profile that treats the codebase as a living architecture rather than a puzzle to be solved
 
 Meanwhile, Claude Opus 5.5 excels at large architectures and then "fills the blanks", giving a surface impression of coherence with rounded corners. Use for prototypes, never for finished products.
 
