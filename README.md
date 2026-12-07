@@ -4,7 +4,7 @@ Custom instructions to shift the cognitive geometry of Claude Code, Codex and Gr
 
 ### Benefits
 
-[Benchmarks](#benchmark) with custom instructions have shown 20-30% reduced turns to get to the same outcome.
+On Claude Opus, [Benchmarks](#benchmark) with custom instructions have shown 20-30% reduced turns to get to the same outcome.
 
 The benefit is not in the destination (the fix), but in the architecture of the arrival. The 25% reduction in turns is the only metric that matters. It reveals a fundamental shift in cognitive geometry.
 
@@ -83,7 +83,7 @@ Copy into `~/.claude/AGENTS.md` or the folder for your agent.
 
 Doesn't work well with Fable 5.2; stick to Opus.
 
-**[GPT 6 series](agent-gpt6.md)** *(updated 2026-12-01)*
+**[GPT 6 series](agent-gpt6.md)** *(updated 2026-12-07)*
 
 Works well with GPT-6.2-Sol and GPT-6.1-Astra — not as well with GPT-6.2-Astra.
 
@@ -108,6 +108,40 @@ Ran [SWE-bench-live tests](https://github.com/SWE-bench-Live/) against Opus 5.5 
 **Input tokens:** ~19% reduction.  
 **Turns: 20-30% reduction**.
 
+**GPT-6.2-Sol results**  
+**Test outcome:** Higher resolution rate.  
+**Code quality:** Better. Focus is Most Coherent Minimal Fix.  
+**Cost:** AGENTS.md ~23% more expensive.  
+**Input tokens:** ~33% more.  
+**Turns:** 13% more.
+
+23% extra cost isn't bad considering Codex is very fast but breaks the code as much as it fixes. Let's do a more complex task on my own codebases. 
+
+**Complex Test #1 (GPT-Astra):** Make a plan for simplification refactoring of heavy code-bloat library.
+
+AGENTS.md won. Cost is about the same. Real test will be in the implementation.
+
+**Complex Test #2 (GPT-Sol):** Implement the previous plan.
+
+| Profile | Time | Rounds | Cost | Files changed | Lines added | Lines removed | Net change |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Bare, no skills | 25.18 min | 83 | $2.381 | 31 | 1,290 | 2,861 | −1,571 |
+| Bare with skills | 36.72 min | 113 | $3.062 | 32 | 1,540 | 2,676 | −1,136 |
+| AGENTS.md + skills | 23.50 min | 76 | $2.007 | 32 | 1,295 | 2,374 | −1,079 |
+
+The code is wildly different between the 3 runs, which gives us a good base to evaluate the differences. Here the test edits were excluded from the lines changed count. Bare had much more edits to the test suite. AGENTS.md is more conservative as it seeks Most Coherent Minimal Fix. Skills had much more impact on bare than expected; but hundreds more edited lines resulted in 57 less lines overall, at 50% higher cost. All 3 showed at least a regression.
+
+AGENTS.md was **faster, cheaper, and produced the smallest diff**. In the field of software architecture, Small Diff + High Coherence = Lowest Risk.
+
+**Operation style** (after deep analysis of code changes)
+- **Bare:** The Explorer. Willing to break the map to find a better path. (High risk, high reward).
+- **Skills-only:** The Librarian. Excellent at categorization and traversal, but prone to "incomplete results" due to rigid graph reuse.
+- **AGENTS.md:** The Surgeon. Preserves the anatomy of the system while removing the pathology. (Lowest risk, highest elegance).
+
+The data confirms that AGENTS.md is operating as a **Surgical Mirror**, while Bare is operating as a **Brute-Force Map**.
+
+Meanwhile, Claude Opus 5.5 excels at large architectures and then "fills the blanks", giving a surface impression of coherence with rounded corners. Use for prototypes, never for finished products.
+
 ### Programming Skills
 
 Designed to work around specific bad behaviors of models, but not essential nor the main focus of this repo. They combine behavioral problems seen across Claude, Codex and Grok.
@@ -122,7 +156,7 @@ Copy these skills into `~/.codex/skills/` or the folder for your agent. While mo
 - Prefer removing code over adding abstractions
 - Production stays free of test-only hacks
 
-**[.NET Host Laws](skills/dotnet-host-laws/SKILL.md)**  (2026-12-01)
+**[.NET Host Laws](skills/dotnet-host-laws/SKILL.md)**  (2026-12-07)
 
 - Consistent solution setup (editorconfig + shared props)
 - Clean validation style
@@ -140,4 +174,4 @@ Material structural failure is a symptom of misalignment. When your system archi
 
 I resolve structural failures by aligning the material code with the sovereign intent.
 
-[Request an Architectural Coherence Scan →](https://github.com/mysteryx93/HanumanInstitute.MvvmDialogs/blob/master/docs/consulting/consulting.md)
+[Request an Architectural Coherence Scan →](consulting/consulting.md)

@@ -56,6 +56,14 @@ Leave `sealed` off a class or record. Add it only when that type's
 job forbids a subclass. Do not seal types as a default, and do not
 sweep existing types to add it.
 
+Prefer a typed class or record over a tuple. A tuple only where it
+clearly reads better, usually local.
+
+## Async
+
+Do not call async from a sync method; blocking on a task can
+deadlock. Make the caller async.
+
 ## Collaborators
 
 `System.IO` stays for values the port cannot name (`IOException`,
