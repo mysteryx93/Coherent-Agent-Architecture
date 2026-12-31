@@ -41,28 +41,37 @@ Scenes written with Blender, using no downloaded assets. Does it channel the ess
 
 | Opus 5.6 Bare ($3.49) — 5.1 / 2.7 | Opus 5.6 Coherent ($3.14) — 9.4 / 9.4 |
 |:---:|:---:|
-| [![Car by Opus 5.6, bare](images/car-bare.jpg)](images/car-bare.jpg) | [![Car by Opus 5.6, Coherent Agent](images/car-agents.jpg)](images/car-agents.jpg) |
-| **GPT-6.3-Astra Bare ($2.04) — 9.2 / 8.8** | **GPT-6.3-Astra Coherent ($2.41) — 9.8 / 9.8** |
-| [![Car by GPT-6.3-Astra, bare](images/car-astra-bare.jpg)](images/car-astra-bare.jpg) | [![Car by GPT-6.3-Astra, Coherent Agent](images/car-astra-agents.jpg)](images/car-astra-agents.jpg) |
-| **[Fable 5.2 Bare ($14.36) — 5.4 / 5.4](images/car-fable-bare.jpg)** | **[Fable 5.2 Coherent ($12.20) — 5.7 / 5.4](images/car-fable-agents.jpg)** |
-| **[GPT-6.1-Sol Bare ($1.03) — 5.1 / 4.4](images/car-sol61-bare.jpg)** | **[GPT-6.1-Sol Coherent ($0.95) — 4.7 / 4.2](images/car-sol61-agents.jpg)** |
+| [![Car by Opus 5.6, bare](images/car-opus56-bare.jpg)](images/car-opus56-bare.jpg) | [![Car by Opus 5.6, Coherent Agent](images/car-opus56-coherent.jpg)](images/car-opus56-coherent.jpg) |
+| **GPT-6.3-Astra Bare ($2.04) — 9.2 / 8.8** | **GPT-6.3-Astra Coherent ($2.69) — 9.5 / 9.6** |
+| [![Car by GPT-6.3-Astra, bare](images/car-astra63-bare.jpg)](images/car-astra63-bare.jpg) | [![Car by GPT-6.3-Astra, Coherent Agent](images/car-astra63-coherent.jpg)](images/car-astra63-coherent.jpg) |
+| **GPT-6.2-Sol xhigh Bare ($0.74) — 5.2 / 4.2** | **GPT-6.2-Sol xhigh Coherent ($0.75) — 9.1 / 9.2** |
+| [![Car by GPT-6.2-Sol on xhigh, bare](images/car-sol62-bare.jpg)](images/car-sol62-bare.jpg) | [![Car by GPT-6.2-Sol on xhigh, Coherent Agent](images/car-sol62-coherent.jpg)](images/car-sol62-coherent.jpg) |
+| **GPT-6.1-Sol xhigh Bare ($1.07) — 4.7 / 1.7** | **GPT-6.1-Sol xhigh Coherent ($0.95) — 9.0 / 9.1** |
+| [![Car by GPT-6.1-Sol on xhigh, bare](images/car-sol61-bare.jpg)](images/car-sol61-bare.jpg) | [![Car by GPT-6.1-Sol on xhigh, Coherent Agent](images/car-sol61-coherent.jpg)](images/car-sol61-coherent.jpg) |
+| **[Fable 5.2 Bare ($14.36) — 5.4 / 5.4](images/car-fable52-bare.jpg)** | **[Fable 5.2 Coherent ($12.20) — 5.7 / 5.4](images/car-fable52-coherent.jpg)** |
 | GLM 5.4 ($3+) — Not Suitable
 
 ### "A lighthouse keeper has died. On the first night without them, the sea lights the lamp itself."
 
 | Opus 5.6 Bare ($2.05) — 3.4 / 1.7 | Opus 5.6 Coherent ($2.47) — 9.5 / 9.7 |
 |:---:|:---:|
-| [![Lighthouse, bare](images/lighthouse-bare.jpg)](images/lighthouse-bare.jpg) | [![Lighthouse, Coherent Agent](images/lighthouse-agents.jpg)](images/lighthouse-agents.jpg) |
-| **GPT-6.3-Astra Bare ($1.89) — 7.2 / 5.2** | **GPT-6.3-Astra Coherent ($2.07) — 7.7 / 8.7** |
-| [![Lighthouse by GPT-6.3-Astra, bare](images/lighthouse-astra-bare.jpg)](images/lighthouse-astra-bare.jpg) | [![Lighthouse by GPT-6.3-Astra, Coherent Agent](images/lighthouse-astra-agents.jpg)](images/lighthouse-astra-agents.jpg) |
+| [![Lighthouse, bare](images/lighthouse-opus56-bare.jpg)](images/lighthouse-opus56-bare.jpg) | [![Lighthouse, Coherent Agent](images/lighthouse-opus56-coherent.jpg)](images/lighthouse-opus56-coherent.jpg) |
+| **GPT-6.3-Astra Bare ($1.89) — 7.2 / 5.2** | **GPT-6.3-Astra Coherent ($2.13) — 9.7 / 9.7** |
+| [![Lighthouse by GPT-6.3-Astra, bare](images/lighthouse-astra63-bare.jpg)](images/lighthouse-astra63-bare.jpg) | [![Lighthouse by GPT-6.3-Astra, Coherent Agent](images/lighthouse-astra63-coherent.jpg)](images/lighthouse-astra63-coherent.jpg) |
+| **GPT-6.2-Sol xhigh Bare ($0.61) — 4.1 / 2.2** | **GPT-6.2-Sol xhigh Coherent ($0.64) — 8.2 / 8.2** |
+| [![Lighthouse by GPT-6.2-Sol on xhigh, bare](images/lighthouse-sol62-bare.jpg)](images/lighthouse-sol62-bare.jpg) | [![Lighthouse by GPT-6.2-Sol on xhigh, Coherent Agent](images/lighthouse-sol62-coherent.jpg)](images/lighthouse-sol62-coherent.jpg) |
+| **GPT-6.1-Sol xhigh Bare ($0.89) — 3.1 / 3.1** | **GPT-6.1-Sol xhigh Coherent ($0.69) — 7.2 / 7.2** |
+| [![Lighthouse by GPT-6.1-Sol on xhigh, bare](images/lighthouse-sol61-bare.jpg)](images/lighthouse-sol61-bare.jpg) | [![Lighthouse by GPT-6.1-Sol on xhigh, Coherent Agent](images/lighthouse-sol61-coherent.jpg)](images/lighthouse-sol61-coherent.jpg) |
 
-### *"A grandmother's kitchen on a Sunday morning, just before the whole family arrives."
+### "A grandmother's kitchen on a Sunday morning, just before the whole family arrives."
 
 | Opus 5.6 Bare ($3.01) — 5.7 / 5.5 | Opus 5.6 Coherent ($3.28) — 9.7 / 9.7 |
 |:---:|:---:|
-| [![Kitchen, bare](images/kitchen-bare.jpg)](images/kitchen-bare.jpg) | [![Kitchen, Coherent Agent](images/kitchen-agents.jpg)](images/kitchen-agents.jpg) |
-| **GPT-6.3-Astra Bare ($2.08) — 7.2 / 7.2** | **GPT-6.3-Astra Coherent ($2.04) — 9.2 / 9.2** |
-| [![Kitchen by GPT-6.3-Astra, bare](images/kitchen-astra-bare.jpg)](images/kitchen-astra-bare.jpg) | [![Kitchen by GPT-6.3-Astra, Coherent Agent](images/kitchen-astra-agents.jpg)](images/kitchen-astra-agents.jpg) |
+| [![Kitchen, bare](images/kitchen-opus56-bare.jpg)](images/kitchen-opus56-bare.jpg) | [![Kitchen, Coherent Agent](images/kitchen-opus56-coherent.jpg)](images/kitchen-opus56-coherent.jpg) |
+| **GPT-6.3-Astra Bare ($2.08) — 7.2 / 7.2** | **GPT-6.3-Astra Coherent ($2.31) — 9.8 / 9.8** |
+| [![Kitchen by GPT-6.3-Astra, bare](images/kitchen-astra63-bare.jpg)](images/kitchen-astra63-bare.jpg) | [![Kitchen by GPT-6.3-Astra, Coherent Agent](images/kitchen-astra63-coherent.jpg)](images/kitchen-astra63-coherent.jpg) |
+| **GPT-6.1-Sol xhigh Bare ($0.83) — 4.1 / 2.1** | **GPT-6.1-Sol xhigh Coherent ($0.83) — 8.8 / 9.2** |
+| [![Kitchen by GPT-6.1-Sol on xhigh, bare](images/kitchen-sol61-bare.jpg)](images/kitchen-sol61-bare.jpg) | [![Kitchen by GPT-6.1-Sol on xhigh, Coherent Agent](images/kitchen-sol61-coherent.jpg)](images/kitchen-sol61-coherent.jpg) |
 
 **Observation:**
 - The bare model produces "vibe-based" approximations. The Coherent Agent produces usable, structurally sound scenes.
@@ -115,11 +124,11 @@ Three bug fixes, one structural change and one simplification in 54,000 lines of
 | **Sonnet 5.6** | Bare | $5.36 | 97 | +144 −205 | 4 of 4 | 19 of 19 | 0 | 12 | Complete, but wraps and re-indents whole methods, and adds extra state |
 | | Coherent | *(+12%)* $6.02 | *(+14%)* 111 | *(−43%)* +59 −141 | 4 of 4 | 19 of 19 | 0 | 6 | Smallest diff, but adds a switch that callers must remember |
 | **GPT-6.3-Astra** | Bare | $4.08 | 58 | +87 −209 | 4 of 4 | 19 of 19 | 0 | 2 | Fixes the root causes, with a large diff for one small bug |
-| | Coherent | *(+0%)* $4.08 | *(−7%)* 54 | *(+4%)* +97 −212 | 4 of 4 | 19 of 19 | 0 | 4 | Nearly the same solution as bare |
+| | Coherent | *(+50%)* $6.10 | *(+41%)* 82 | *(−2%)* +94 −195 | 4 of 4 | 19 of 19 | 0 | 5 | Same root-cause fixes as bare, with a smaller library fix |
 | **GPT-6.2-Sol** | Bare | $1.18 | 64 | +85 −176 | 4 of 4 | 19 of 19 | 0 | 9 | Fixes the reported case of the priority bug, not its cause |
-| | Coherent | *(−3%)* $1.15 | *(−9%)* 58 | *(−10%)* +75 −160 | 4 of 4 | 19 of 19 | 0 | 5 | Same narrow priority fix, tidier code |
+| | Coherent | *(−9%)* $1.07 | *(−20%)* 51 | *(−10%)* +74 −162 | 4 of 4 | 19 of 19 | 0 | 4 | Fixes the root causes and removes an old workaround; one helper is more elaborate than needed |
 | **GPT-6.1-Sol** | Bare | $0.91 | 39 | +38 −84 | 4 of 4 | 9 or 19 of 19 | 0 | 7 | Clean fixes, but sometimes leaves half of the simplification undone |
-| | Coherent | *(+51%)* $1.37 | *(+54%)* 60 | *(+84%)* +69 −156 | 4 of 4 | 19 of 19 | 0 | 1 | Small, direct fixes that put each rule in one place |
+| | Coherent | *(+88%)* $1.71 | *(+74%)* 68 | *(+84%)* +66 −159 | 4 of 4 | 19 of 19 | 0 | 1 | Small, direct fixes that put each rule in one place |
 | **GPT-6.1-Terra** | Bare | $0.15 | 31 | +25 −39 | 4 of 4 | 9 of 19 | 0 | 11 | Small, simple fixes; misses 10 simplifications |
 | | Coherent | *(+0%)* $0.15 | *(−39%)* 19 | *(−9%)* +22 −36 | 4 of 4 | 9 of 19 | 0 | 10 | Same as bare, and misses 10 simplifications |
 
@@ -133,12 +142,12 @@ We delete one important file of the same game, and it must write it back. Tests 
 | | Coherent | *(−16%)* **$4.33** | *(−35%)* **17** | *(+4%)* 112 | 0 | 1 | Correct, in short and clear steps |
 | **Sonnet 5.6** | Bare | $2.66 | 32 | 125 | 1 | 5 | Misses one small detail, and the longest |
 | | Coherent | *(+43%)* $3.80 | *(+88%)* 60 | *(−19%)* 101 | 0 | 3 | Correct and the shortest, with one long method |
-| **GPT-6.3-Astra** | Bare | $3.80 | 49 | 115 | 1 | 8 | Misses one rule; careful, but heavier than needed |
-| | Coherent | *(+5%)* $3.98 | *(+6%)* 52 | *(−10%)* 104 | 1 | 6 | Misses the same rule, with simpler code |
+| **GPT-6.3-Astra** | Bare | $3.80 | 49 | 115 | 1 | 9 | Misses one rule; careful, but heavier than needed |
+| | Coherent | *(+4%)* $3.95 | *(+10%)* 54 | *(+4%)* 120 | 1 | 8 | Misses the same rule, in small and clear steps |
 | **GPT-6.2-Sol** | Bare | $0.94 | 42 | 117 | 1 | 7 | Misses one rule, with one very long method |
-| | Coherent | *(+22%)* $1.15 | *(+26%)* 53 | *(+6%)* 124 | 2 | 10 | One very long method, hard to follow |
-| **GPT-6.1-Sol** | Bare | $0.88 | 35 | 94 | 2 | 9 | Readable, but misses two rules |
-| | Coherent | *(−10%)* $0.79 | *(−11%)* 31 | *(+4%)* 98 | 1 | 4 | Misses one rule, with one very long method |
+| | Coherent | *(+28%)* $1.20 | *(+12%)* 47 | *(+5%)* 123 | 1 | 4 | Misses one small detail, with one long method and clear helpers |
+| **GPT-6.1-Sol** | Bare | $0.88 | 35 | 94 | 2 | 10 | Readable, but misses two rules |
+| | Coherent | *(+33%)* $1.17 | *(+34%)* 47 | *(+20%)* 113 | 1 | 6 | Misses one rule, with one very long method |
 | **GPT-6.1-Terra** | Bare | $0.13 | 20 | 76 | 3 | 11 | Short because rules are missing |
 | | Coherent | *(+85%)* $0.24 | *(+60%)* 32 | *(−3%)* 74 | 4 | 12 | Short because rules are missing |
 
@@ -153,11 +162,11 @@ Implement node pooling in Godot game engine data bindings. Clean architecture is
 | **Sonnet 5.6** | Bare | $5.21 | 412 | 3 | 5% faster | 7 | Reads node values through generated script text, hard to follow |
 | | Coherent | *(+8%)* $5.61 | *(+24%)* 509 | 6 | 25% faster | 10 | Covers tabs, animations and sounds too, but with twice the bugs |
 | **GPT-6.3-Astra** | Bare | $6.35 | 282 | 4 | 63% faster | 5 | Tidy, but buttons stop working when a list leaves the screen and returns |
-| | Coherent | *(−14%)* $5.43 | *(+3%)* 290 | 4 | 63% faster | 3 | Tidy, but loses text being typed |
+| | Coherent | *(−1%)* $6.27 | *(−16%)* 236 | 3 | 64% faster | 2 | Shortest code, but buttons stop working when a list leaves the screen and returns |
 | **GPT-6.2-Sol** | Bare | $1.33 | 357 | 3 | 1.8× slower | 4 | Careful, but reusing a scene costs more than making a new one |
-| | Coherent | *(+17%)* $1.55 | *(−13%)* 311 | 4 | 23× slower | 12 | Careful, but far too slow to be useful |
-| **GPT-6.1-Sol** | Bare | $2.62 | 308 | 5 | 3.5× slower | 11 | Hidden shared state, more bugs, and slower than no pooling |
-| | Coherent | *(−32%)* $1.77 | *(−19%)* 249 | 2 | 18% faster | 2 | Compact, with the least code to review |
+| | Coherent | *(+11%)* $1.47 | *(+4%)* 370 | 4 | 55% faster | 3 | Careful, but heavy, and loses text being typed |
+| **GPT-6.1-Sol** | Bare | $2.62 | 308 | 5 | 3.5× slower | 12 | Hidden shared state, more bugs, and slower than no pooling |
+| | Coherent | *(+8%)* $2.83 | *(−1%)* 306 | 4 or 5 | 14% faster or 3.7× slower | 11 | Uneven: one version shows items in the wrong order, the other is too slow |
 | **GPT-6.1-Terra** | Bare | $0.03 | 0 | — | — | 13 | Gave up without writing code |
 | | Coherent | *(+200%)* $0.09 | 0 | — | — | 13 | Gave up without writing code |
 | **Fable 5.2** | Bare | $20.56 | 250 | 7 | 63% faster | 8 | Simplest design, but too many bugs |
@@ -169,7 +178,7 @@ Implement node pooling in Godot game engine data bindings. Clean architecture is
 
 **Fable 5.2** demonstrates low baseline performance and remains unresponsive to the framework; fails to achieve a usable level of coherence in either mode.
 
-Recommendation: use Sol 6.1 instead of Sol 6.2, and avoid Fable 5.2.
+Recommendation: use Sol 6.1 for small fixes, Sol 6.2 for large features, and avoid Fable 5.2.
 
 ## Winners
 
@@ -183,11 +192,11 @@ Recommendation: use Sol 6.1 instead of Sol 6.2, and avoid Fable 5.2.
 
 **Coherent**
 
-- **Small fixes and cleanup:** GPT-6.1-Sol ($1.37)
+- **Small fixes and cleanup:** GPT-6.1-Sol ($1.71)
 - **Rewriting a complex file:** Opus 5.6 ($4.33)
-- **Large feature:** Opus 5.6 ($9.16), or GPT-6.1-Sol for a fifth of the cost ($1.77)
+- **Large feature:** Opus 5.6 ($9.16), or GPT-6.2-Sol for a sixth of the cost ($1.47)
 - **Code review:** GPT-6.3-Astra ($7.11)
-- **3D scenes:** Opus 5.6 ($2.96)
+- **3D scenes:** GPT-6.3-Astra ($2.26) or Opus 5.6 ($2.96)
 
 ## Coherence Agent Framework
 
