@@ -73,9 +73,7 @@ Scenes written with Blender, using no downloaded assets. Hard reasoning. Costs a
 | **GPT-6.1-Sol xhigh Bare ($0.83)** | **GPT-6.1-Sol xhigh Coherent ($0.83)** |
 | [![Kitchen by GPT-6.1-Sol on xhigh, bare](images/small/kitchen-sol61-bare.jpg)](images/kitchen-sol61-bare.jpg) | [![Kitchen by GPT-6.1-Sol on xhigh, Coherent Agent](images/small/kitchen-sol61-coherent.jpg)](images/kitchen-sol61-coherent.jpg) |
 
-**Observation:**
-- The bare model produces "vibe-based" approximations. The Coherent Agent produces usable, structurally sound scenes.
-- Opus 5.6 sees a massive leap; Astra 6.3 makes it only slightly move alive.
+The bare model produces "vibe-based" approximations. The Coherent Agent produces usable, structurally sound scenes. To me, only one of the two is usable at all.
 
 ## The Reasoning Shift
 
