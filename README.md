@@ -181,8 +181,6 @@ Implement node pooling in Godot game engine data bindings. Clean architecture is
 | | **Coherent** | *(+11%)* $1.47 | *(+4%)* 370 | 4 | 55% faster | 3 |
 | **GPT-6.1-Sol** | **Bare** | $2.62 | 308 | 5 | 3.5× slower | 12 |
 | | **Coherent** | *(+8%)* $2.83 | *(−1%)* 306 | 4 or 5 | 14% faster or 3.7× slower | 11 |
-| **GPT-6.1-Terra** | **Bare** | $0.03 | 0 | — | — | 13 |
-| | **Coherent** | *(+200%)* $0.09 | 0 | — | — | 13 |
 | **Fable 5.2** | **Bare** | $20.56 | 250 | 7 | 63% faster | 8 |
 | | **Coherent** | *(+9%)* $22.44 | *(+3%)* 257 | 7 | 64% faster | 9 |
 
