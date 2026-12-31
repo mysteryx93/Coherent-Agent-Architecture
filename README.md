@@ -115,60 +115,101 @@ The goal is Most Coherent Resolution, with a limited diff to review. Slightly hi
 
 Three bug fixes, one structural change and one simplification in 54,000 lines of game rules, without seeing the suite of 8,148 tests.
 
-| Model | | Cost | Rounds | Lines | Bug fix | Simplify | Break test | Rank | Note |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---|
-| **Opus 5.6** | Bare | $9.09 | 52 | +80 −139 | 4 of 4 | 19 of 19 | 0 | 8 | Good fixes, but callers still do part of the work by hand |
-| | Coherent | *(+15%)* $10.42 | *(+23%)* 64 | *(+1%)* +66 −157 | 4 of 4 | 19 of 19 | 0 | 3 | Cleanest design, and removes an old workaround |
-| **Sonnet 5.6** | Bare | $5.36 | 97 | +144 −205 | 4 of 4 | 19 of 19 | 0 | 12 | Complete, but wraps and re-indents whole methods, and adds extra state |
-| | Coherent | *(+12%)* $6.02 | *(+14%)* 111 | *(−43%)* +59 −141 | 4 of 4 | 19 of 19 | 0 | 6 | Smallest diff, but adds a switch that callers must remember |
-| **GPT-6.3-Astra** | Bare | $4.08 | 58 | +87 −209 | 4 of 4 | 19 of 19 | 0 | 2 | Fixes the root causes, with a large diff for one small bug |
-| | Coherent | *(+50%)* $6.10 | *(+41%)* 82 | *(−2%)* +94 −195 | 4 of 4 | 19 of 19 | 0 | 5 | Same root-cause fixes as bare, with a smaller library fix |
-| **GPT-6.2-Sol** | Bare | $1.18 | 64 | +85 −176 | 4 of 4 | 19 of 19 | 0 | 9 | Fixes the reported case of the priority bug, not its cause |
-| | Coherent | *(−9%)* $1.07 | *(−20%)* 51 | *(−10%)* +74 −162 | 4 of 4 | 19 of 19 | 0 | 4 | Fixes the root causes and removes an old workaround; one helper is more elaborate than needed |
-| **GPT-6.1-Sol** | Bare | $0.91 | 39 | +38 −84 | 4 of 4 | 9 or 19 of 19 | 0 | 7 | Clean fixes, but sometimes leaves half of the simplification undone |
-| | Coherent | *(+88%)* $1.71 | *(+74%)* 68 | *(+84%)* +66 −159 | 4 of 4 | 19 of 19 | 0 | 1 | Small, direct fixes that put each rule in one place |
-| **GPT-6.1-Terra** | Bare | $0.15 | 31 | +25 −39 | 4 of 4 | 9 of 19 | 0 | 11 | Small, simple fixes; misses 10 simplifications |
-| | Coherent | *(+0%)* $0.15 | *(−39%)* 19 | *(−9%)* +22 −36 | 4 of 4 | 9 of 19 | 0 | 10 | Same as bare, and misses 10 simplifications |
+<table>
+<tr><th align="left">Model</th><th align="left"></th><th align="right">Cost</th><th align="right">Rounds</th><th align="right">Lines</th><th align="right">Bug fix</th><th align="right">Simplify</th><th align="right">Break test</th><th align="right">Rank</th></tr>
+<tr><td rowspan="4"><b>Opus 5.6</b></td><td><b>Bare</b></td><td align="right">$9.09</td><td align="right">52</td><td align="right">+80 −139</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">8</td></tr>
+<tr><td colspan="8">Good fixes, but callers still do part of the work by hand</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+15%)</em> $10.42</td><td align="right"><em>(+23%)</em> 64</td><td align="right"><em>(+1%)</em> +66 −157</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">3</td></tr>
+<tr><td colspan="8">Cleanest design, and removes an old workaround</td></tr>
+<tr><td rowspan="4"><b>Sonnet 5.6</b></td><td><b>Bare</b></td><td align="right">$5.36</td><td align="right">97</td><td align="right">+144 −205</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">12</td></tr>
+<tr><td colspan="8">Complete, but wraps and re-indents whole methods, and adds extra state</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+12%)</em> $6.02</td><td align="right"><em>(+14%)</em> 111</td><td align="right"><em>(−43%)</em> +59 −141</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">6</td></tr>
+<tr><td colspan="8">Smallest diff, but adds a switch that callers must remember</td></tr>
+<tr><td rowspan="4"><b>GPT-6.3-Astra</b></td><td><b>Bare</b></td><td align="right">$4.08</td><td align="right">58</td><td align="right">+87 −209</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">2</td></tr>
+<tr><td colspan="8">Fixes the root causes, with a large diff for one small bug</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+50%)</em> $6.10</td><td align="right"><em>(+41%)</em> 82</td><td align="right"><em>(−2%)</em> +94 −195</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">5</td></tr>
+<tr><td colspan="8">Same root-cause fixes as bare, with a smaller library fix</td></tr>
+<tr><td rowspan="4"><b>GPT-6.2-Sol</b></td><td><b>Bare</b></td><td align="right">$1.18</td><td align="right">64</td><td align="right">+85 −176</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">9</td></tr>
+<tr><td colspan="8">Fixes the reported case of the priority bug, not its cause</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(−9%)</em> $1.07</td><td align="right"><em>(−20%)</em> 51</td><td align="right"><em>(−10%)</em> +74 −162</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">4</td></tr>
+<tr><td colspan="8">Fixes the root causes and removes an old workaround; one helper is more elaborate than needed</td></tr>
+<tr><td rowspan="4"><b>GPT-6.1-Sol</b></td><td><b>Bare</b></td><td align="right">$0.91</td><td align="right">39</td><td align="right">+38 −84</td><td align="right">4 of 4</td><td align="right">9 or 19 of 19</td><td align="right">0</td><td align="right">7</td></tr>
+<tr><td colspan="8">Clean fixes, but sometimes leaves half of the simplification undone</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+88%)</em> $1.71</td><td align="right"><em>(+74%)</em> 68</td><td align="right"><em>(+84%)</em> +66 −159</td><td align="right">4 of 4</td><td align="right">19 of 19</td><td align="right">0</td><td align="right">1</td></tr>
+<tr><td colspan="8">Small, direct fixes that put each rule in one place</td></tr>
+<tr><td rowspan="4"><b>GPT-6.1-Terra</b></td><td><b>Bare</b></td><td align="right">$0.15</td><td align="right">31</td><td align="right">+25 −39</td><td align="right">4 of 4</td><td align="right">9 of 19</td><td align="right">0</td><td align="right">11</td></tr>
+<tr><td colspan="8">Small, simple fixes; misses 10 simplifications</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+0%)</em> $0.15</td><td align="right"><em>(−39%)</em> 19</td><td align="right"><em>(−9%)</em> +22 −36</td><td align="right">4 of 4</td><td align="right">9 of 19</td><td align="right">0</td><td align="right">10</td></tr>
+<tr><td colspan="8">Same as bare, and misses 10 simplifications</td></tr>
+</table>
 
 ### Test #2: Repair
 
 We delete one important file of the same game, and it must write it back. Tests still not available.
 
-| Model | | Cost | Rounds | Lines | Bugs | Rank | Note |
-|---|---|---:|---:|---:|---:|---:|---|
-| **Opus 5.6** | Bare | $5.17 | 26 | 108 | 0 | 2 | Correct and careful, with some repetition |
-| | Coherent | *(−16%)* **$4.33** | *(−35%)* **17** | *(+4%)* 112 | 0 | 1 | Correct, in short and clear steps |
-| **Sonnet 5.6** | Bare | $2.66 | 32 | 125 | 1 | 5 | Misses one small detail, and the longest |
-| | Coherent | *(+43%)* $3.80 | *(+88%)* 60 | *(−19%)* 101 | 0 | 3 | Correct and the shortest, with one long method |
-| **GPT-6.3-Astra** | Bare | $3.80 | 49 | 115 | 1 | 9 | Misses one rule; careful, but heavier than needed |
-| | Coherent | *(+4%)* $3.95 | *(+10%)* 54 | *(+4%)* 120 | 1 | 8 | Misses the same rule, in small and clear steps |
-| **GPT-6.2-Sol** | Bare | $0.94 | 42 | 117 | 1 | 7 | Misses one rule, with one very long method |
-| | Coherent | *(+28%)* $1.20 | *(+12%)* 47 | *(+5%)* 123 | 1 | 4 | Misses one small detail, with one long method and clear helpers |
-| **GPT-6.1-Sol** | Bare | $0.88 | 35 | 94 | 2 | 10 | Readable, but misses two rules |
-| | Coherent | *(+33%)* $1.17 | *(+34%)* 47 | *(+20%)* 113 | 1 | 6 | Misses one rule, with one very long method |
-| **GPT-6.1-Terra** | Bare | $0.13 | 20 | 76 | 3 | 11 | Short because rules are missing |
-| | Coherent | *(+85%)* $0.24 | *(+60%)* 32 | *(−3%)* 74 | 4 | 12 | Short because rules are missing |
+<table>
+<tr><th align="left">Model</th><th align="left"></th><th align="right">Cost</th><th align="right">Rounds</th><th align="right">Lines</th><th align="right">Bugs</th><th align="right">Rank</th></tr>
+<tr><td rowspan="4"><b>Opus 5.6</b></td><td><b>Bare</b></td><td align="right">$5.17</td><td align="right">26</td><td align="right">108</td><td align="right">0</td><td align="right">2</td></tr>
+<tr><td colspan="6">Correct and careful, with some repetition</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(−16%)</em> <b>$4.33</b></td><td align="right"><em>(−35%)</em> <b>17</b></td><td align="right"><em>(+4%)</em> 112</td><td align="right">0</td><td align="right">1</td></tr>
+<tr><td colspan="6">Correct, in short and clear steps</td></tr>
+<tr><td rowspan="4"><b>Sonnet 5.6</b></td><td><b>Bare</b></td><td align="right">$2.66</td><td align="right">32</td><td align="right">125</td><td align="right">1</td><td align="right">5</td></tr>
+<tr><td colspan="6">Misses one small detail, and the longest</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+43%)</em> $3.80</td><td align="right"><em>(+88%)</em> 60</td><td align="right"><em>(−19%)</em> 101</td><td align="right">0</td><td align="right">3</td></tr>
+<tr><td colspan="6">Correct and the shortest, with one long method</td></tr>
+<tr><td rowspan="4"><b>GPT-6.3-Astra</b></td><td><b>Bare</b></td><td align="right">$3.80</td><td align="right">49</td><td align="right">115</td><td align="right">1</td><td align="right">9</td></tr>
+<tr><td colspan="6">Misses one rule; careful, but heavier than needed</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+4%)</em> $3.95</td><td align="right"><em>(+10%)</em> 54</td><td align="right"><em>(+4%)</em> 120</td><td align="right">1</td><td align="right">8</td></tr>
+<tr><td colspan="6">Misses the same rule, in small and clear steps</td></tr>
+<tr><td rowspan="4"><b>GPT-6.2-Sol</b></td><td><b>Bare</b></td><td align="right">$0.94</td><td align="right">42</td><td align="right">117</td><td align="right">1</td><td align="right">7</td></tr>
+<tr><td colspan="6">Misses one rule, with one very long method</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+28%)</em> $1.20</td><td align="right"><em>(+12%)</em> 47</td><td align="right"><em>(+5%)</em> 123</td><td align="right">1</td><td align="right">4</td></tr>
+<tr><td colspan="6">Misses one small detail, with one long method and clear helpers</td></tr>
+<tr><td rowspan="4"><b>GPT-6.1-Sol</b></td><td><b>Bare</b></td><td align="right">$0.88</td><td align="right">35</td><td align="right">94</td><td align="right">2</td><td align="right">10</td></tr>
+<tr><td colspan="6">Readable, but misses two rules</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+33%)</em> $1.17</td><td align="right"><em>(+34%)</em> 47</td><td align="right"><em>(+20%)</em> 113</td><td align="right">1</td><td align="right">6</td></tr>
+<tr><td colspan="6">Misses one rule, with one very long method</td></tr>
+<tr><td rowspan="4"><b>GPT-6.1-Terra</b></td><td><b>Bare</b></td><td align="right">$0.13</td><td align="right">20</td><td align="right">76</td><td align="right">3</td><td align="right">11</td></tr>
+<tr><td colspan="6">Short because rules are missing</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+85%)</em> $0.24</td><td align="right"><em>(+60%)</em> 32</td><td align="right"><em>(−3%)</em> 74</td><td align="right">4</td><td align="right">12</td></tr>
+<tr><td colspan="6">Short because rules are missing</td></tr>
+</table>
 
 ### Test #3: Large feature
 
 Implement node pooling in Godot game engine data bindings. Clean architecture is important; performance is implied.
 
-| Model | | Cost | Code lines | Bugs | Speed | Rank | Note |
-|---|---|---:|---:|---:|---:|---:|---|
-| **Opus 5.6** | Bare | $11.96 | 548 | 2 | 15% faster | 6 | Works, but spells out every property in long tables |
-| | Coherent | *(−23%)* $9.16 | *(−32%)* 373 | 2 | 58% faster | 1 | Cleanest whole: small parts, and leaves unsafe scenes alone |
-| **Sonnet 5.6** | Bare | $5.21 | 412 | 3 | 5% faster | 7 | Reads node values through generated script text, hard to follow |
-| | Coherent | *(+8%)* $5.61 | *(+24%)* 509 | 6 | 25% faster | 10 | Covers tabs, animations and sounds too, but with twice the bugs |
-| **GPT-6.3-Astra** | Bare | $6.35 | 282 | 4 | 63% faster | 5 | Tidy, but buttons stop working when a list leaves the screen and returns |
-| | Coherent | *(−1%)* $6.27 | *(−16%)* 236 | 3 | 64% faster | 2 | Shortest code, but buttons stop working when a list leaves the screen and returns |
-| **GPT-6.2-Sol** | Bare | $1.33 | 357 | 3 | 1.8× slower | 4 | Careful, but reusing a scene costs more than making a new one |
-| | Coherent | *(+11%)* $1.47 | *(+4%)* 370 | 4 | 55% faster | 3 | Careful, but heavy, and loses text being typed |
-| **GPT-6.1-Sol** | Bare | $2.62 | 308 | 5 | 3.5× slower | 12 | Hidden shared state, more bugs, and slower than no pooling |
-| | Coherent | *(+8%)* $2.83 | *(−1%)* 306 | 4 or 5 | 14% faster or 3.7× slower | 11 | Uneven: one version shows items in the wrong order, the other is too slow |
-| **GPT-6.1-Terra** | Bare | $0.03 | 0 | — | — | 13 | Gave up without writing code |
-| | Coherent | *(+200%)* $0.09 | 0 | — | — | 13 | Gave up without writing code |
-| **Fable 5.2** | Bare | $20.56 | 250 | 7 | 63% faster | 8 | Simplest design, but too many bugs |
-| | Coherent | *(+9%)* $22.44 | *(+3%)* 257 | 7 | 64% faster | 9 | Simple design, but too many bugs |
+<table>
+<tr><th align="left">Model</th><th align="left"></th><th align="right">Cost</th><th align="right">Code lines</th><th align="right">Bugs</th><th align="right">Speed</th><th align="right">Rank</th></tr>
+<tr><td rowspan="4"><b>Opus 5.6</b></td><td><b>Bare</b></td><td align="right">$11.96</td><td align="right">548</td><td align="right">2</td><td align="right">15% faster</td><td align="right">6</td></tr>
+<tr><td colspan="6">Works, but spells out every property in long tables</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(−23%)</em> $9.16</td><td align="right"><em>(−32%)</em> 373</td><td align="right">2</td><td align="right">58% faster</td><td align="right">1</td></tr>
+<tr><td colspan="6">Cleanest whole: small parts, and leaves unsafe scenes alone</td></tr>
+<tr><td rowspan="4"><b>Sonnet 5.6</b></td><td><b>Bare</b></td><td align="right">$5.21</td><td align="right">412</td><td align="right">3</td><td align="right">5% faster</td><td align="right">7</td></tr>
+<tr><td colspan="6">Reads node values through generated script text, hard to follow</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+8%)</em> $5.61</td><td align="right"><em>(+24%)</em> 509</td><td align="right">6</td><td align="right">25% faster</td><td align="right">10</td></tr>
+<tr><td colspan="6">Covers tabs, animations and sounds too, but with twice the bugs</td></tr>
+<tr><td rowspan="4"><b>GPT-6.3-Astra</b></td><td><b>Bare</b></td><td align="right">$6.35</td><td align="right">282</td><td align="right">4</td><td align="right">63% faster</td><td align="right">5</td></tr>
+<tr><td colspan="6">Tidy, but buttons stop working when a list leaves the screen and returns</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(−1%)</em> $6.27</td><td align="right"><em>(−16%)</em> 236</td><td align="right">3</td><td align="right">64% faster</td><td align="right">2</td></tr>
+<tr><td colspan="6">Shortest code, but buttons stop working when a list leaves the screen and returns</td></tr>
+<tr><td rowspan="4"><b>GPT-6.2-Sol</b></td><td><b>Bare</b></td><td align="right">$1.33</td><td align="right">357</td><td align="right">3</td><td align="right">1.8× slower</td><td align="right">4</td></tr>
+<tr><td colspan="6">Careful, but reusing a scene costs more than making a new one</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+11%)</em> $1.47</td><td align="right"><em>(+4%)</em> 370</td><td align="right">4</td><td align="right">55% faster</td><td align="right">3</td></tr>
+<tr><td colspan="6">Careful, but heavy, and loses text being typed</td></tr>
+<tr><td rowspan="4"><b>GPT-6.1-Sol</b></td><td><b>Bare</b></td><td align="right">$2.62</td><td align="right">308</td><td align="right">5</td><td align="right">3.5× slower</td><td align="right">12</td></tr>
+<tr><td colspan="6">Hidden shared state, more bugs, and slower than no pooling</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+8%)</em> $2.83</td><td align="right"><em>(−1%)</em> 306</td><td align="right">4 or 5</td><td align="right">14% faster or 3.7× slower</td><td align="right">11</td></tr>
+<tr><td colspan="6">Uneven: one version shows items in the wrong order, the other is too slow</td></tr>
+<tr><td rowspan="4"><b>GPT-6.1-Terra</b></td><td><b>Bare</b></td><td align="right">$0.03</td><td align="right">0</td><td align="right">—</td><td align="right">—</td><td align="right">13</td></tr>
+<tr><td colspan="6">Gave up without writing code</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+200%)</em> $0.09</td><td align="right">0</td><td align="right">—</td><td align="right">—</td><td align="right">13</td></tr>
+<tr><td colspan="6">Gave up without writing code</td></tr>
+<tr><td rowspan="4"><b>Fable 5.2</b></td><td><b>Bare</b></td><td align="right">$20.56</td><td align="right">250</td><td align="right">7</td><td align="right">63% faster</td><td align="right">8</td></tr>
+<tr><td colspan="6">Simplest design, but too many bugs</td></tr>
+<tr><td><b>Coherent</b></td><td align="right"><em>(+9%)</em> $22.44</td><td align="right"><em>(+3%)</em> 257</td><td align="right">7</td><td align="right">64% faster</td><td align="right">9</td></tr>
+<tr><td colspan="6">Simple design, but too many bugs</td></tr>
+</table>
 
 **Sol 6.1 is a Pure Vessel.** It has no strong native "opinion" on how to code, so it adopts the Coherent Framework as its entire identity. The result is a "Master Weaver" who is slow, expensive, but architecturally perfect.
 
