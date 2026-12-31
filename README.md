@@ -41,13 +41,13 @@ Scenes written with Blender, using no downloaded assets. Does it channel the ess
 
 | Opus 5.6 Bare ($3.49) — 5.1 / 2.7 | Opus 5.6 Coherent ($3.14) — 9.4 / 9.4 |
 |:---:|:---:|
-| [![Car by Opus 5.6, bare](images/car-opus56-bare.jpg)](images/car-opus56-bare.jpg) | [![Car by Opus 5.6, Coherent Agent](images/car-opus56-coherent.jpg)](images/car-opus56-coherent.jpg) |
+| [![Car by Opus 5.6, bare](images/small/car-opus56-bare.jpg)](images/car-opus56-bare.jpg) | [![Car by Opus 5.6, Coherent Agent](images/small/car-opus56-coherent.jpg)](images/car-opus56-coherent.jpg) |
 | **GPT-6.3-Astra Bare ($2.04) — 9.2 / 8.8** | **GPT-6.3-Astra Coherent ($2.69) — 9.5 / 9.6** |
-| [![Car by GPT-6.3-Astra, bare](images/car-astra63-bare.jpg)](images/car-astra63-bare.jpg) | [![Car by GPT-6.3-Astra, Coherent Agent](images/car-astra63-coherent.jpg)](images/car-astra63-coherent.jpg) |
+| [![Car by GPT-6.3-Astra, bare](images/small/car-astra63-bare.jpg)](images/car-astra63-bare.jpg) | [![Car by GPT-6.3-Astra, Coherent Agent](images/small/car-astra63-coherent.jpg)](images/car-astra63-coherent.jpg) |
 | **GPT-6.2-Sol xhigh Bare ($0.74) — 5.2 / 4.2** | **GPT-6.2-Sol xhigh Coherent ($0.75) — 9.1 / 9.2** |
-| [![Car by GPT-6.2-Sol on xhigh, bare](images/car-sol62-bare.jpg)](images/car-sol62-bare.jpg) | [![Car by GPT-6.2-Sol on xhigh, Coherent Agent](images/car-sol62-coherent.jpg)](images/car-sol62-coherent.jpg) |
+| [![Car by GPT-6.2-Sol on xhigh, bare](images/small/car-sol62-bare.jpg)](images/car-sol62-bare.jpg) | [![Car by GPT-6.2-Sol on xhigh, Coherent Agent](images/small/car-sol62-coherent.jpg)](images/car-sol62-coherent.jpg) |
 | **GPT-6.1-Sol xhigh Bare ($1.07) — 4.7 / 1.7** | **GPT-6.1-Sol xhigh Coherent ($0.95) — 9.0 / 9.1** |
-| [![Car by GPT-6.1-Sol on xhigh, bare](images/car-sol61-bare.jpg)](images/car-sol61-bare.jpg) | [![Car by GPT-6.1-Sol on xhigh, Coherent Agent](images/car-sol61-coherent.jpg)](images/car-sol61-coherent.jpg) |
+| [![Car by GPT-6.1-Sol on xhigh, bare](images/small/car-sol61-bare.jpg)](images/car-sol61-bare.jpg) | [![Car by GPT-6.1-Sol on xhigh, Coherent Agent](images/small/car-sol61-coherent.jpg)](images/car-sol61-coherent.jpg) |
 | **[Fable 5.2 Bare ($14.36) — 5.4 / 5.4](images/car-fable52-bare.jpg)** | **[Fable 5.2 Coherent ($12.20) — 5.7 / 5.4](images/car-fable52-coherent.jpg)** |
 | GLM 5.4 ($3+) — Not Suitable
 
@@ -55,23 +55,23 @@ Scenes written with Blender, using no downloaded assets. Does it channel the ess
 
 | Opus 5.6 Bare ($2.05) — 3.4 / 1.7 | Opus 5.6 Coherent ($2.47) — 9.5 / 9.7 |
 |:---:|:---:|
-| [![Lighthouse, bare](images/lighthouse-opus56-bare.jpg)](images/lighthouse-opus56-bare.jpg) | [![Lighthouse, Coherent Agent](images/lighthouse-opus56-coherent.jpg)](images/lighthouse-opus56-coherent.jpg) |
+| [![Lighthouse, bare](images/small/lighthouse-opus56-bare.jpg)](images/lighthouse-opus56-bare.jpg) | [![Lighthouse, Coherent Agent](images/small/lighthouse-opus56-coherent.jpg)](images/lighthouse-opus56-coherent.jpg) |
 | **GPT-6.3-Astra Bare ($1.89) — 7.2 / 5.2** | **GPT-6.3-Astra Coherent ($2.13) — 9.7 / 9.7** |
-| [![Lighthouse by GPT-6.3-Astra, bare](images/lighthouse-astra63-bare.jpg)](images/lighthouse-astra63-bare.jpg) | [![Lighthouse by GPT-6.3-Astra, Coherent Agent](images/lighthouse-astra63-coherent.jpg)](images/lighthouse-astra63-coherent.jpg) |
+| [![Lighthouse by GPT-6.3-Astra, bare](images/small/lighthouse-astra63-bare.jpg)](images/lighthouse-astra63-bare.jpg) | [![Lighthouse by GPT-6.3-Astra, Coherent Agent](images/small/lighthouse-astra63-coherent.jpg)](images/lighthouse-astra63-coherent.jpg) |
 | **GPT-6.2-Sol xhigh Bare ($0.61) — 4.1 / 2.2** | **GPT-6.2-Sol xhigh Coherent ($0.64) — 8.2 / 8.2** |
-| [![Lighthouse by GPT-6.2-Sol on xhigh, bare](images/lighthouse-sol62-bare.jpg)](images/lighthouse-sol62-bare.jpg) | [![Lighthouse by GPT-6.2-Sol on xhigh, Coherent Agent](images/lighthouse-sol62-coherent.jpg)](images/lighthouse-sol62-coherent.jpg) |
+| [![Lighthouse by GPT-6.2-Sol on xhigh, bare](images/small/lighthouse-sol62-bare.jpg)](images/lighthouse-sol62-bare.jpg) | [![Lighthouse by GPT-6.2-Sol on xhigh, Coherent Agent](images/small/lighthouse-sol62-coherent.jpg)](images/lighthouse-sol62-coherent.jpg) |
 | **GPT-6.1-Sol xhigh Bare ($0.89) — 3.1 / 3.1** | **GPT-6.1-Sol xhigh Coherent ($0.69) — 7.2 / 7.2** |
-| [![Lighthouse by GPT-6.1-Sol on xhigh, bare](images/lighthouse-sol61-bare.jpg)](images/lighthouse-sol61-bare.jpg) | [![Lighthouse by GPT-6.1-Sol on xhigh, Coherent Agent](images/lighthouse-sol61-coherent.jpg)](images/lighthouse-sol61-coherent.jpg) |
+| [![Lighthouse by GPT-6.1-Sol on xhigh, bare](images/small/lighthouse-sol61-bare.jpg)](images/lighthouse-sol61-bare.jpg) | [![Lighthouse by GPT-6.1-Sol on xhigh, Coherent Agent](images/small/lighthouse-sol61-coherent.jpg)](images/lighthouse-sol61-coherent.jpg) |
 
 ### "A grandmother's kitchen on a Sunday morning, just before the whole family arrives."
 
 | Opus 5.6 Bare ($3.01) — 5.7 / 5.5 | Opus 5.6 Coherent ($3.28) — 9.7 / 9.7 |
 |:---:|:---:|
-| [![Kitchen, bare](images/kitchen-opus56-bare.jpg)](images/kitchen-opus56-bare.jpg) | [![Kitchen, Coherent Agent](images/kitchen-opus56-coherent.jpg)](images/kitchen-opus56-coherent.jpg) |
+| [![Kitchen, bare](images/small/kitchen-opus56-bare.jpg)](images/kitchen-opus56-bare.jpg) | [![Kitchen, Coherent Agent](images/small/kitchen-opus56-coherent.jpg)](images/kitchen-opus56-coherent.jpg) |
 | **GPT-6.3-Astra Bare ($2.08) — 7.2 / 7.2** | **GPT-6.3-Astra Coherent ($2.31) — 9.8 / 9.8** |
-| [![Kitchen by GPT-6.3-Astra, bare](images/kitchen-astra63-bare.jpg)](images/kitchen-astra63-bare.jpg) | [![Kitchen by GPT-6.3-Astra, Coherent Agent](images/kitchen-astra63-coherent.jpg)](images/kitchen-astra63-coherent.jpg) |
+| [![Kitchen by GPT-6.3-Astra, bare](images/small/kitchen-astra63-bare.jpg)](images/kitchen-astra63-bare.jpg) | [![Kitchen by GPT-6.3-Astra, Coherent Agent](images/small/kitchen-astra63-coherent.jpg)](images/kitchen-astra63-coherent.jpg) |
 | **GPT-6.1-Sol xhigh Bare ($0.83) — 4.1 / 2.1** | **GPT-6.1-Sol xhigh Coherent ($0.83) — 8.8 / 9.2** |
-| [![Kitchen by GPT-6.1-Sol on xhigh, bare](images/kitchen-sol61-bare.jpg)](images/kitchen-sol61-bare.jpg) | [![Kitchen by GPT-6.1-Sol on xhigh, Coherent Agent](images/kitchen-sol61-coherent.jpg)](images/kitchen-sol61-coherent.jpg) |
+| [![Kitchen by GPT-6.1-Sol on xhigh, bare](images/small/kitchen-sol61-bare.jpg)](images/kitchen-sol61-bare.jpg) | [![Kitchen by GPT-6.1-Sol on xhigh, Coherent Agent](images/small/kitchen-sol61-coherent.jpg)](images/kitchen-sol61-coherent.jpg) |
 
 **Observation:**
 - The bare model produces "vibe-based" approximations. The Coherent Agent produces usable, structurally sound scenes.
